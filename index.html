@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meu Portfólio de Design</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #f4f4f9;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    header {
+      background: #222;
+      color: #fff;
+      padding: 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+    }
+
+    nav {
+      margin-top: 10px;
+    }
+
+    nav a {
+      color: #fff;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: #00c6ff;
+    }
+
+    section {
+      padding: 40px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    .about, .services, .contact {
+      background: #fff;
+      margin-bottom: 20px;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0px 3px 6px rgba(0,0,0,0.1);
+    }
+
+    /* Galeria de imagens */
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr); /* 3 colunas */
+      gap: 20px;
+      justify-items: center;
+      margin-top: 20px;
+    }
+
+    .gallery img {
+      width: 300px;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 12px;
+      box-shadow: 0px 4px 8px rgba(0,0,0,0.2);
+      transition: transform 0.3s;
+    }
+
+    .gallery img:hover {
+      transform: scale(1.05);
+    }
+
+    #galeria h2 {
+      text-align: center;
+      font-size: 1.8rem;
+      margin-bottom: 20px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #222;
+      color: #fff;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Meu Portfólio de Design</h1>
+    <nav>
+      <a href="#sobre">Sobre</a>
+      <a href="#galeria">Galeria</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </header>
+
+  <section id="sobre" class="about">
+    <h2>Sobre Mim</h2>
+    <p>Olá! Sou um criador de design apaixonado por transformar ideias em imagens criativas. Trabalho com identidade visual, artes para redes sociais, apresentações e muito mais.</p>
+  </section>
+
+  <section id="galeria">
+    <h2>Exemplos de Design</h2>
+    <div class="gallery">
+      <!-- Linha 1 -->
+      <img src="https://img.freepik.com/free-psd/creative-digital-marketing-agency-presentation-template_53876-122571.jpg?w=800" alt="Slide sobre Criação de Conteúdo Online">
+      <img src="https://img.freepik.com/free-psd/social-media-marketing-template_505751-3237.jpg?w=800" alt="Exemplo de Post para Instagram">
+      <img src="https://img.freepik.com/free-psd/online-marketing-agency-presentation-template_53876-120982.jpg?w=800" alt="Exemplo de Banner Digital">
+
+      <!-- Linha 2 -->
+      <img src="https://img.freepik.com/free-psd/corporate-presentation-template-with-gradient_23-2149079391.jpg?w=800" alt="Slide sobre Identidade Visual">
+      <img src="https://img.freepik.com/free-psd/marketing-agency-presentation-template_53876-121270.jpg?w=800" alt="Exemplo de Slide Moderno">
+      <img src="https://img.freepik.com/free-psd/digital-business-presentation-template_53876-120983.jpg?w=800" alt="Exemplo de Apresentação Digital">
+    </div>
+  </section>
+
+  <section id="servicos" class="services">
+    <h2>Serviços</h2>
+    <ul>
+      <li>✔ Criação de logotipos</li>
+      <li>✔ Artes para redes sociais</li>
+      <li>✔ Design de banners e flyers</li>
+      <li>✔ Identidade visual completa</li>
+      <li>✔ Slides e apresentações profissionais</li>
+    </ul>
+  </section>
+
+  <section id="contato" class="contact">
+    <h2>Entre em Contato</h2>
+    <p>📧 Email:staeny010@email.com</a></p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Meu Portfólio de Design - Todos os direitos reservados.</p>
+  </footer>
+</body>
+</html>
